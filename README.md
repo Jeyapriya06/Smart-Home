@@ -1,2 +1,20 @@
-# Smart-Home
-Family management platform with shared dashboard, meal planner, grocery list, chores &amp; cleaning tracker, family document storage, birthday management, profile settings, and family member invitations with role-based access (Head/Member).
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/29f77209-3347-4039-a487-07dfaae4896a
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
